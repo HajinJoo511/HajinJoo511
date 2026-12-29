@@ -37,7 +37,7 @@
 ### 수상 및 전시
 
 - **KAIST 산업디자인학과 상설전시** · [Exhalo](https://www.movelab.design/exhalo) (2026-)
-- **대전디자인진흥원 AI 크리에이티브 챌린지** · Exhalo로 대상, 4인 공동수상 (2025.07)
+- **대전디자인진흥원 AI 크리에이티브 챌린지** · Exhalo로 대상, [4인 공동수상](https://www.kaist.ac.kr/news/html/news/?mode=V&mng_no=49290) (2025.07)
 - **KAIST 우수과제전** · 그래픽디자인 포스터 전시 (2024.11)
 
 ### 소셜
