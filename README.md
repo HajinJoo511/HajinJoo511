@@ -1,4 +1,4 @@
-# Adam Hajin Joo
+# Hajin Joo
 
 산업디자인을 공부하면서 앱과 웹을 만듭니다.
 
@@ -6,25 +6,25 @@
 - **관심사**: UI·그래픽 디자인, 영상, 일정·습관 관리 도구
 - **도구**: Photoshop, Illustrator, InDesign, Premiere Pro, After Effects
 
-### [Project Board ↗](https://adamhajinjoo.github.io/ProjectBoard/)
+### [Project Board ↗](https://hajinjoo511.github.io/ProjectBoard/)
 
 내가 만드는 도구와 기록을 한곳에.
 
 <table>
 <tr>
-<td width="72" align="center"><img src="https://raw.githubusercontent.com/AdamHajinJoo/ProjectBoard/main/assets/quran.png" width="40" height="40" alt=""></td>
-<td><a href="https://adamhajinjoo.github.io/quran-korean-reader/"><b>꾸란 의미의 한국어 새번역</b></a> · 웹 · 비밀번호 필요<br>한국어 해역과 아랍어 원문을 나란히 읽는 리더</td>
+<td width="72" align="center"><img src="https://raw.githubusercontent.com/HajinJoo511/ProjectBoard/main/assets/quran.png" width="40" height="40" alt=""></td>
+<td><a href="https://hajinjoo511.github.io/quran-korean-reader/"><b>꾸란 의미의 한국어 새번역</b></a> · 웹 · 비밀번호 필요<br>한국어 해역과 아랍어 원문을 나란히 읽는 리더</td>
 </tr>
 <tr>
-<td width="72" align="center"><img src="https://raw.githubusercontent.com/AdamHajinJoo/ProjectBoard/main/assets/weekcanvas.png" width="40" height="40" alt=""></td>
+<td width="72" align="center"><img src="https://raw.githubusercontent.com/HajinJoo511/ProjectBoard/main/assets/weekcanvas.png" width="40" height="40" alt=""></td>
 <td><b>Weekcanvas</b> · macOS · 개발 중<br>주간 캘린더 · 루틴과 할 일</td>
 </tr>
 <tr>
-<td width="72" align="center"><img src="https://raw.githubusercontent.com/AdamHajinJoo/ProjectBoard/main/assets/missionalarm.png" width="40" height="40" alt=""></td>
+<td width="72" align="center"><img src="https://raw.githubusercontent.com/HajinJoo511/ProjectBoard/main/assets/missionalarm.png" width="40" height="40" alt=""></td>
 <td><b>기상</b> · Android · 개발 중<br>미션을 완료해야 꺼지는 알람</td>
 </tr>
 <tr>
-<td width="72" align="center"><img src="https://raw.githubusercontent.com/AdamHajinJoo/ProjectBoard/main/assets/sift.png" width="40" height="40" alt=""></td>
+<td width="72" align="center"><img src="https://raw.githubusercontent.com/HajinJoo511/ProjectBoard/main/assets/sift.png" width="40" height="40" alt=""></td>
 <td><b>Sift</b> · 웹 · 개발 중<br>YouTube 좋아요 기록 정리와 회고</td>
 </tr>
 </table>
