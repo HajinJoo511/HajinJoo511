@@ -17,7 +17,7 @@
 </tr>
 <tr>
 <td width="72" align="center"><img src="https://raw.githubusercontent.com/HajinJoo511/ProjectBoard/main/assets/weekcanvas.png" width="40" height="40" alt=""></td>
-<td><b>Weekcanvas</b> · macOS · 개발 중<br>주간 캘린더 · 루틴과 할 일</td>
+<td><b>Weekcanvas</b> · macOS · 개발 중<br>루틴과 할 일을 함께 보는 Mac용 주간 캘린더</td>
 </tr>
 <tr>
 <td width="72" align="center"><img src="https://raw.githubusercontent.com/HajinJoo511/ProjectBoard/main/assets/missionalarm.png" width="40" height="40" alt=""></td>
@@ -31,12 +31,12 @@
 
 ### 경력
 
-- **KAIST 산업디자인학과 Move Lab** · 인턴 (2026.06-)<br>자율 제연 드론 Exhalo 디자인
+- **[KAIST 산업디자인학과 Move Lab](https://www.movelab.design/)** · 인턴 (2026.06-)<br>자율 제연 드론 [Exhalo](https://www.movelab.design/exhalo) 디자인
 - **(주)리프트** · 마케팅 및 디자인 (2024.05-2025.01)<br>IR 자료, 홍보 이미지, 명함 제작과 운영 방식 컨설팅
 
 ### 수상 및 전시
 
-- **KAIST 산업디자인학과 상설전시** · Exhalo (2026-)
+- **KAIST 산업디자인학과 상설전시** · [Exhalo](https://www.movelab.design/exhalo) (2026-)
 - **대전디자인진흥원 AI 크리에이티브 챌린지** · Exhalo로 대상, 4인 공동수상 (2025.07)
 - **KAIST 우수과제전** · 그래픽디자인 포스터 전시 (2024.11)
 
