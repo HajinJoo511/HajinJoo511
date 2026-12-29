@@ -39,3 +39,10 @@
 - **KAIST 산업디자인학과 상설전시** · Exhalo (2026-)
 - **대전디자인진흥원 AI 크리에이티브 챌린지** · Exhalo로 대상, 4인 공동수상 (2025.07)
 - **KAIST 우수과제전** · 그래픽디자인 포스터 전시 (2024.11)
+
+### 소셜
+
+- [joos.workspace](https://www.instagram.com/joos.workspace/) · Instagram · 포트폴리오
+- [long.saseol](https://www.instagram.com/long.saseol/) · Instagram · 글
+- [\_.jhj\_draw](https://www.instagram.com/_.jhj_draw/) · Instagram · 그림
+- [JOO Hajin](https://www.youtube.com/channel/UC8VOeTXCptWWVQ81poPmzkg) · YouTube
