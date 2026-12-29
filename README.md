@@ -2,7 +2,7 @@
 
 산업디자인을 공부하면서 앱과 웹을 만듭니다.
 
-- **학교**: Industrial Design, KAIST (2023-)
+- **학교**: KAIST 산업디자인학과 (2024-), 새내기과정학부 (2023)
 - **관심사**: UI·그래픽 디자인, 영상, 일정·습관 관리 도구
 - **도구**: Photoshop, Illustrator, InDesign, Premiere Pro, After Effects
 
