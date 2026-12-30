@@ -28,8 +28,8 @@
 <td><b>Sift</b> · 웹 · 개발 중<br>YouTube 좋아요 기록 정리와 회고</td>
 </tr>
 <tr>
-<td width="72" align="center"><img src="https://raw.githubusercontent.com/HajinJoo511/ProjectBoard/main/assets/cover-maker.svg" width="40" height="40" alt=""></td>
-<td><b>cover-maker</b> · 웹 · 개발 중<br>틀에 사진과 글을 넣어 홍보 이미지를 만드는 편집기</td>
+<td width="72" align="center"><img src="https://raw.githubusercontent.com/HajinJoo511/ProjectBoard/main/assets/cover-maker.png" width="40" height="40" alt=""></td>
+<td><b>작업대</b> · macOS · 개발 중<br>틀에 사진과 글을 넣어 홍보 이미지를 만드는 편집기</td>
 </tr>
 </table>
 
